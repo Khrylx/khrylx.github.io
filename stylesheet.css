@@ -500,18 +500,9 @@ span.highlight {
   }
 }
 
-/* Three featured projects in the first row, four in the second. */
 @media (min-width: 676px) {
   .selected_research_grid {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-  }
-
-  .research_item {
-    grid-column: span 3;
-  }
-
-  .research_item:nth-child(-n+3) {
-    grid-column: span 4;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .research_thumbnail {
@@ -528,16 +519,8 @@ span.highlight {
 /* Responsive design for mobile devices */
 @media (min-width: 481px) and (max-width: 675px) {
   .selected_research_grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 15px;
-  }
-
-  .research_item {
-    grid-column: span 2;
-  }
-
-  .research_item:last-child:nth-child(odd) {
-    grid-column: 2 / span 2;
   }
 }
 
